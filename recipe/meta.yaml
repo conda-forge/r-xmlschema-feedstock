@@ -3,7 +3,7 @@
 
 package:
   name: r-xmlschema
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://github.com/omegahat/XMLSchema/archive/{{ commit }}.tar.gz
